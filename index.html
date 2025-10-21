@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container px-5 position-relative">
+        <div class="title my-1  py-5 text-center ">
+            <h1 class="position-relative d-inline">Bookmarker</h1>
+
+        </div>
+        <hr class="dottedline">
+
+        <div class="container py-2 bookmark ">
+            <h2 class=" text-center"><i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites<i
+                    class="fa-solid fa-bookmark"></i></h2>
+            <div class="input py-4 ">
+                <div class="name">
+                    <h5><i class="fa-solid fa-book-bookmark"></i> Site Name</h5>
+                    <input oninput="validationName()" type="text" id="siteName" class="form-control " placeholder="Bookmark Name" aria-label="Username"
+                        aria-describedby="visible-addon">
+                </div>
+
+                <div class="name py-4">
+                    <h5><i class="fa-solid fa-link"></i> Site URL</h5>
+                    <input oninput="validationUrl()" type="text" class="form-control " id="siteUrl" placeholder=" Website URL" aria-label="Username"
+                        aria-describedby="visible-addon">
+                </div>
+                <div class="d-flex justify-content-center ">
+                    <button type="button" onclick="submit()" class="btn btn-danger px-5">Submit</button>
+                </div>
+            </div>
+            <hr class="dottedline">
+
+            <table class="table text-center">
+                <thead>
+                    <tr>
+                        <th scope="col">Index</th>
+                        <th scope="col">Website Name</th>
+                        <th scope="col">Visit</th>
+                        <th scope="col">Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="myData">
+                   
+                   
+                </tbody>
+            </table>
+
+
+        </div>
+
+        <div class="message py-3 d-flex flex-column align-items-start justify-content-start d-none" id="message">
+            <div class="head w-100  p-3 d-flex justify-content-between  ">
+                <div class="color d-flex  justify-content-start align-items-start">
+                    <div class="box box1"></div>
+                    <div class="box box2"></div>
+                    <div class="box box3"></div>
+
+                </div>
+                <div class="x" id="close">
+                    <button onclick="closeTab()"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+            </div>
+
+            <div>
+                <h2 class="px-3">Site Name or Url is not valid, Please follow the rules below :</h2>
+            </div>
+
+            <div class="info px-3 py-4">
+                <div class="info1 d-flex justify-content-start gap-2">
+                    <button><i class="fa-solid fa-arrow-right"></i></button>
+                    <h2>Site name must contain at least 3 characters</h2>
+                </div>
+                <div class="info1 d-flex justify-content-start gap-2">
+                    <button><i class="fa-solid fa-arrow-right"></i></button>
+                    <h2>Site URL must be a valid one</h2>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

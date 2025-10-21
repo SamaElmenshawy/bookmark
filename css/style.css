@@ -1,0 +1,123 @@
+body{
+    background-color: #F7ECDE;
+}
+
+
+.title h1{
+    font-size: 50px;
+    font-weight: 500;
+     font-family: "Pacifico", cursive;
+    
+}
+.title h1::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    bottom: 10px;
+    
+    height: 20px;
+    background-color: #FEC260;
+    z-index: -1;
+    transition: all .5s;
+}
+.title h1:hover::after{
+height: 40%;
+
+}
+.dottedline{
+      border: none;
+  border-top: 2px dotted black; /* thickness + color */
+  width: 100%;
+}
+.bookmark h2{
+    font-size: 25px;
+    font-weight: 700;
+  font-family: "Righteous", sans-serif;
+  background-image:linear-gradient( to right ,rgba(64, 165, 91,1),rgba(179, 172, 73,1))!important ; 
+  background-clip: text ;
+color: transparent
+}
+.bookmark h5{
+    font-family: "Righteous", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+.form-control:focus{
+    border-color: rgb(217, 156, 57);
+        box-shadow: 0 0 0 .25rem rgba(217, 156, 57,.3);
+}
+
+    .visit{
+        background-color: #9eb23b;
+        border-color: #9eb23b;
+        color: #fff;
+    }
+   .visit:hover{
+    background-color:#8a9e23 ;
+    border-color: #6e8018;
+    color: #fff;
+   }  
+
+.message{
+    width: 450px;
+    height: 280px;
+    background-color: white;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translatey(-50%);
+    transform: translatex(-50%);
+    border-radius: 10px;
+    border: #FEBE2E 2px solid;
+
+}
+.box{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+.box1{
+    background-color: red;
+}
+.box2{
+background-color: #FEBE2E;
+}
+.box3{
+background-color: green;
+}
+.x button{
+    border: none;
+    background-color: transparent;
+}
+.message h2{
+    font-size: 21px;
+    font-weight: 400;
+    font-family:"Righteous", sans-serif ;
+}
+.info button {
+    border-radius: 50%;
+    background-color: transparent;
+    color: red;
+    border-color: red;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+
+    
+}
+.info button{
+    font-size: 10px;
+}
+.info h2{
+    font-size: 18px;
+    font-weight: 400;
+}
